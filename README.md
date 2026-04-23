@@ -1,4 +1,4 @@
-# 🏥 Patient Disease Risk Predictor
+# Patient Disease Risk Predictor
 
 An end-to-end machine learning system that predicts **diabetes risk level**
 (Low / Medium / High) from patient clinical parameters, with a Streamlit web UI
@@ -6,7 +6,7 @@ and SHAP-based explainability.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 patient-risk-predictor/
@@ -40,7 +40,7 @@ patient-risk-predictor/
 ### 1. Clone / download the project
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/troilus05s/patient-risk-predictor.git
 cd patient-risk-predictor
 ```
 
